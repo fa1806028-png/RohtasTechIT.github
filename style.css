@@ -1,0 +1,121 @@
+/* ===== LECTURE 13: FLEXBOX DESIGN ===== */
+html { scroll-behavior: smooth; }
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+
+/* flex-direction: row = side bar on left, content on right */
+body { display: flex; flex-direction: row; margin: 0; background: #f2f4f8; color: #222; line-height: 1.6; }
+
+/* ---------- Side navigation ---------- */
+#top-header {
+    flex: 0 0 240px;              /* flex: grow shrink basis */
+    align-self: flex-start;       /* align-self: keep own height */
+    position: sticky; top: 0; height: 100vh; overflow-y: auto;
+    display: flex;
+    flex-direction: column;       /* top to bottom */
+    align-items: center;          /* center on cross axis */
+    padding: 1.5rem 1rem;
+    background: #07123f; color: #fff; text-align: center;
+}
+.logo { width: 7rem; border-radius: 50%; background: #fff; }
+#top-header h1 { font-size: 1.3rem; }
+#top-header p { font-size: 0.85rem; }
+nav { align-self: stretch; }      /* align-self: full width */
+nav ul { display: flex; flex-direction: column; gap: 0.7rem; padding: 0; list-style: none; }
+nav a {
+    display: flex;
+    justify-content: flex-start;  /* text starts from left */
+    align-items: center;
+    padding: 0.8rem 1rem;
+    border-radius: 0.5rem; border-left: 4px solid #ffc21c;
+    background: rgba(255,255,255,0.08); color: #fff;
+    text-decoration: none; font-weight: bold;
+}
+nav a:hover { background: #ffc21c; color: #07123f; }
+
+/* ---------- Content ---------- */
+.page { flex: 1; min-width: 0; display: flex; flex-direction: column; }   /* flex-grow: 1 */
+.card-box { margin: 1rem; padding: 1.5rem; background: #fff; border-radius: 1rem; box-shadow: 0 4px 16px rgba(0,0,0,0.1); }
+h2 { margin-top: 0; color: #07123f; border-bottom: 4px solid #ffc21c; }
+
+/* About: wrap + flex */
+#about { display: flex; flex-wrap: wrap; align-content: space-between; gap: 1rem; }
+#about h2, #about .banner { flex-basis: 100%; }
+#about p { flex: 1 1 250px; margin: 0; }
+.banner img { display: block; width: 100%; border-radius: 0.8rem; }
+
+/* ---------- Course cards ---------- */
+.cards { display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 1.5rem; }
+.card {
+    flex: 0 1 230px;
+    display: flex;
+    flex-direction: column;       /* image on top, text below */
+    overflow: hidden; border-radius: 1rem; background: #07123f; color: #fff; text-align: center;
+}
+.card:hover { transform: translateY(-6px); box-shadow: 0 10px 24px rgba(7,18,63,0.4); }
+.art { width: 100%; aspect-ratio: 4 / 3; background: url("rohatastech_banner.jpg") no-repeat; background-size: 589.5% auto; }
+.gen { background-position: 31.7% 61%; }
+.video { background-position: 74.9% 61%; }
+.web { background-position: 96.6% 61%; }
+.desc { flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between; align-items: center; padding: 0.5rem 1rem 1rem; }
+.desc h3 { margin: 0.3rem 0; color: #ffc21c; }
+.desc p { margin: 0.3rem 0; }
+.desc a, button { padding: 0.6rem 1.4rem; border: 0; border-radius: 2rem; background: #ffc21c; color: #07123f; font-weight: bold; text-decoration: none; cursor: pointer; }
+.perks { display: flex; flex-wrap: wrap; justify-content: space-evenly; gap: 1rem; padding: 0; list-style: none; }
+.perks li { flex: 1 1 180px; text-align: center; padding: 0.8rem; background: #e8eaf6; border-radius: 0.5rem; }
+
+/* ---------- Table ---------- */
+table { width: 100%; border-collapse: collapse; text-align: center; }
+th { background: #07123f; color: #fff; }
+th, td { padding: 0.6rem; border-bottom: 1px solid #ddd; }
+
+/* ---------- Form, search, footer ---------- */
+.form-group { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-bottom: 1rem; }
+.form-group > label:first-child, .form-group > p { flex-basis: 220px; margin: 0; }
+input, select, textarea { padding: 0.6rem; border: 1px solid #bbb; border-radius: 0.4rem; }
+input[type="text"], input[type="password"], input[type="number"], select, textarea { flex: 1; min-width: 0; }
+.form-group br { display: none; }
+aside form { display: flex; flex-wrap: nowrap; gap: 0.6rem; }
+#main-footer { display: flex; justify-content: center; padding: 1rem; background: #07123f; color: #fff; }
+
+/* ---------- Mobile: side bar moves to the top ---------- */
+@media (max-width: 700px) {
+    body { flex-direction: column; }
+    #top-header { flex-basis: auto; align-self: stretch; position: static; height: auto; }
+    nav ul { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+}
+
+/* ===== Cover photo (fills the screen) ===== */
+main { display: flex; flex-direction: column; }
+.hero {
+    display: flex;
+    flex-direction: column-reverse;   /* first item sits at the bottom */
+    justify-content: flex-start;      /* start = bottom in column-reverse */
+    align-items: center;
+    min-height: 100vh;
+    padding: 3rem 1rem;
+    text-align: center; color: #fff;
+    background: linear-gradient(rgba(7,18,63,0.2), rgba(7,18,63,0.85)), url("cover.png") center / cover;
+}
+.hero h2 { font-size: 2.5rem; margin: 0; color: #fff; }
+.hero a { padding: 0.8rem 2rem; border-radius: 2rem; background: #ffc21c; color: #07123f; font-weight: bold; text-decoration: none; }
+
+/* ===== Remaining Lecture 13 concepts ===== */
+#about { align-items: flex-start; }                     /* align-items: flex-start */
+#about .skills { flex: 2 2 100px; }                     /* grow shrink basis */
+#about .skills + p { flex: 2 100px; }                   /* grow basis */
+.cards { align-content: space-around; }                 /* align-content: space-around */
+.desc a { align-self: center; }                         /* align-self: center */
+.perks { align-items: flex-end; }                       /* align-items: flex-end */
+.form-group:last-child { flex-direction: row-reverse; justify-content: center; }
+.contact {
+    display: flex;
+    flex-wrap: wrap-reverse;          /* new lines stack upwards */
+    align-content: space-evenly;      /* space between lines */
+    align-items: baseline;            /* line up text */
+    gap: 1rem;
+}
+.contact p { flex: 100px; padding: 1rem; background: #e8eaf6; border-radius: 0.5rem; }   /* flex: basis */
+.contact p:first-child { flex: 1; align-self: baseline; }      /* flex: grow; align-self: baseline */
+.contact p:last-child { align-self: flex-end; }                /* align-self: flex-end */
+#main-footer { justify-content: space-around; align-content: baseline; }
+aside form { flex-wrap: nowrap; justify-content: flex-end; }   /* nowrap, flex-end */

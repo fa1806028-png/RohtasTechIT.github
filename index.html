@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RohtasTech IT Center Jhelum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation (Semantic Markup + Lists + Links) -->
+    <!-- FLEX: body is a row, so header becomes the side bar (flex-direction: column) -->
+    <header id="top-header">
+        <!-- Logo: golden box-shadow, rotate + scale on hover (lecture 11) -->
+        <img class="logo" src="RohtasTechlogo.png" alt="RohtasTech logo">
+        <h1>RohtasTech IT Center Jhelum</h1>
+        <p>Learn <b>Practical Digital Skills</b> &amp; Build Real Projects!</p>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#fees">Fee Structure</a></li>
+                <li><a href="#admission">Admission</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- FLEX: right side takes the remaining width (flex: 1) -->
+    <div class="page">
+
+    <main>
+        <!-- Cover: flex-direction column-reverse, align-items center -->
+        <section id="home" class="hero">
+            <a href="#admission">Apply now</a>
+            <p>Learn Practical Digital Skills &amp; Build Real Projects</p>
+            <h2>RohtasTech IT Center Jhelum</h2>
+            <!-- Cover logo: glow, rotate + scale on hover (lecture 11) -->
+        </section>
+
+        <!-- About Section (Text, Sup/Sub, Span, Image) -->
+        <section id="about" class="card-box">
+            <h2>Welcome to RohtasTech</h2>
+            <p class="skills">
+                Build your digital skills through practical learning in
+                <span>Web Development</span>, <span>AI Video Editing</span>,
+                <span>Generative AI</span>, and <span>Coding</span>.
+            </p>
+            <p>
+                Turn your ideas into real projects, grow your confidence, and take the 1<sup>st</sup> step toward your future.
+                Formula for success: Practice<sub>2</sub> + Consistency!
+            </p>
+            <div class="banner">
+                 <video width="100%" height="800" controls><source src="farhanweb.mp4" type="video/mp4"></video>
+            </div>
+        </section>
+
+        <!-- Courses Section (Ordered & Unordered Lists) -->
+        <section id="courses" class="card-box">
+            <h2>Our Featured Courses</h2>
+            <!-- FLEX: wrap, justify-content, flex shorthand; image on top (column) -->
+            <div class="cards">
+
+                <!-- Web Development card -->
+                <div class="card">
+                    <!-- PUT YOUR WEB DEVELOPMENT IMAGE HERE: change the file name in src="" -->
+                    <img class="art web" src="website development.jpg" alt="" style="display: block; object-fit: cover;">
+                    <div class="desc">
+                        <h3>Web Development</h3>
+                        <p>Frontend Development with programming</p>
+                        <p class="price">PKR 3,000 / month</p>
+                        <a href="#admission">Apply now</a>
+                    </div>
+                </div>
+
+                <!-- Generative AI card -->
+                <div class="card">
+                    <!-- PUT YOUR GENERATIVE AI IMAGE HERE: change the file name in src="" -->
+                    <img class="art gen" src="generative.jpg" alt="" style="display: block; object-fit: cover;">
+                    <div class="desc">
+                        <h3>Generative AI</h3>
+                        <p>Prompt Engineering for creativity</p>
+                        <p class="price">PKR 3,000 / month</p>
+                        <a href="#admission">Apply now</a>
+                    </div>
+                </div>
+
+                <!-- AI Video Editing card -->
+                <div class="card">
+                    <!-- PUT YOUR AI VIDEO EDITING IMAGE HERE: change the file name in src="" -->
+                    <img class="art video" src="aivideo.jpg" alt="" style="display: block; object-fit: cover;">
+                    <div class="desc">
+                        <h3>AI Video Editing</h3>
+                        <p>Create videos with AI tools</p>
+                        <p class="price">PKR 3,000 / month</p>
+                        <a href="#admission">Apply now</a>
+                    </div>
+                </div>
+
+                <!-- E-Commerce card -->
+                <div class="card">
+                    <!-- PUT YOUR E-COMMERCE IMAGE HERE: change the file name in src="" -->
+                    <img class="art" src="ecommerce.jpg" alt="" style="display: block; object-fit: cover;">
+                    <div class="desc">
+                        <h3>E-Commerce</h3>
+                        <p>Start and manage an online store</p>
+                        <p class="price">PKR 3,000 / month</p>
+                        <a href="#admission">Apply now</a>
+                    </div>
+                </div>
+
+                <!-- YouTube Automation card -->
+                <div class="card">
+                    <!-- PUT YOUR YOUTUBE AUTOMATION IMAGE HERE: change the file name in src="" -->
+                    <img class="art" src="Youtube.jpg" alt="" style="display: block; object-fit: cover;">
+                    <div class="desc">
+                        <h3>YouTube Automation</h3>
+                        <p>Plan and grow YouTube channels</p>
+                        <p class="price">PKR 3,000 / month</p>
+                        <a href="#admission">Apply now</a>
+                    </div>
+                </div>
+
+                <!-- HTML, CSS &amp; JavaScript card -->
+                <div class="card">
+                    <!-- PUT YOUR HTML, CSS & JAVASCRIPT IMAGE HERE: change the file name in src="" -->
+                    <img class="art" src="HTML.jpg" alt="" style="display: block; object-fit: cover;">
+                    <div class="desc">
+                        <h3>HTML, CSS &amp; JavaScript</h3>
+                        <p>Build responsive, interactive websites</p>
+                        <p class="price">PKR 3,000 / month</p>
+                        <a href="#admission">Apply now</a>
+                    </div>
+                </div>
+
+                <!-- Python card -->
+                <div class="card">
+                    <!-- PUT YOUR PYTHON IMAGE HERE: change the file name in src="" -->
+                    <img class="art" src="python.jpg" alt="" style="display: block; object-fit: cover;">
+                    <div class="desc">
+                        <h3>Python</h3>
+                        <p>Learn programming from the basics</p>
+                        <p class="price">PKR 3,000 / month</p>
+                        <a href="#admission">Apply now</a>
+                    </div>
+                </div>
+
+                <!-- Amazon Virtual Assistant card -->
+                <div class="card">
+                    <!-- PUT YOUR AMAZON VIRTUAL ASSISTANT IMAGE HERE: change the file name in src="" -->
+                    <img class="art" src="amazon.jpg" alt="" style="display: block; object-fit: cover;">
+                    <div class="desc">
+                        <h3>Amazon Virtual Assistant</h3>
+                        <p>Product research and listing management</p>
+                        <p class="price">PKR 3,000 / month</p>
+                        <a href="#admission">Apply now</a>
+                    </div>
+                </div>
+
+                <!-- Shopify card -->
+                <div class="card">
+                    <!-- PUT YOUR SHOPIFY IMAGE HERE: change the file name in src="" -->
+                    <img class="art" src="shopify.jpg" alt="" style="display: block; object-fit: cover;">
+                    <div class="desc">
+                        <h3>Shopify</h3>
+                        <p>Design and launch a Shopify store</p>
+                        <p class="price">PKR 3,000 / month</p>
+                        <a href="#admission">Apply now</a>
+                    </div>
+                </div>
+
+                <!-- Graphic Designing card -->
+                <div class="card">
+                    <!-- PUT YOUR GRAPHIC DESIGNING IMAGE HERE: change the file name in src="" -->
+                    <img class="art" src="Graphic Design.jpg" alt="" style="display: block; object-fit: cover;">
+                    <div class="desc">
+                        <h3>Graphic Designing</h3>
+                        <p>Create logos, posters and social posts</p>
+                        <p class="price">PKR 3,000 / month</p>
+                        <a href="#admission">Apply now</a>
+                    </div>
+                </div>
+
+                <!-- SEO card -->
+                <div class="card">
+                    <!-- PUT YOUR SEO IMAGE HERE: change the file name in src="" -->
+                    <img class="art" src="seo.jpg" alt="" style="display: block; object-fit: cover;">
+                    <div class="desc">
+                        <h3>SEO</h3>
+                        <p>Help websites rank higher on Google</p>
+                        <p class="price">PKR 3,000 / month</p>
+                        <a href="#admission">Apply now</a>
+                    </div>
+                </div>
+
+                <!-- WordPress card -->
+                <div class="card">
+                    <!-- PUT YOUR WORDPRESS IMAGE HERE: change the file name in src="" -->
+                    <img class="art" src="wordpress.jpg" alt="" style="display: block; object-fit: cover;">
+                    <div class="desc">
+                        <h3>WordPress</h3>
+                        <p>Build websites with little coding</p>
+                        <p class="price">PKR 3,000 / month</p>
+                        <a href="#admission">Apply now</a>
+                    </div>
+                </div>
+            </div>
+
+            <h3>What You Get</h3>
+            <ul class="perks">
+                <li>100% Practical Classes</li>
+                <li>Real-World Projects</li>
+                <li>Certificate of Completion</li>
+            </ul>
+        </section>
+
+        <!-- Table Section (Semantic Table, Colspan, Rowspan) -->
+        <section id="fees" class="card-box">
+            <h2>Course Duration &amp; Fee Structure</h2>
+            <table>
+                <caption>RohtasTech Batch 2026 Schedule</caption>
+                <thead>
+                    <tr>
+                        <th rowspan="2">Course Name</th>
+                        <th colspan="2">Fee Details</th>
+                    </tr>
+                    <tr>
+                        <th>Duration</th>
+                        <th>Monthly Fee</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Web Development</td>
+                        <td>3 Months</td>
+                        <td>PKR 3,000</td>
+                    </tr>
+                    <tr>
+                        <td>Generative AI</td>
+                        <td>2 Months</td>
+                        <td>PKR 3,000</td>
+                    </tr>
+                    <tr>
+                        <td>AI Video Editing</td>
+                        <td>2 Months</td>
+                        <td>PKR 3,000</td>
+                    </tr>
+                    <tr>
+                        <td>E-Commerce</td>
+                        <td>To be announced</td>
+                        <td>PKR 3,000</td>
+                    </tr>
+                    <tr>
+                        <td>YouTube Automation</td>
+                        <td>To be announced</td>
+                        <td>PKR 3,000</td>
+                    </tr>
+                    <tr>
+                        <td>HTML, CSS &amp; JavaScript</td>
+                        <td>To be announced</td>
+                        <td>PKR 3,000</td>
+                    </tr>
+                    <tr>
+                        <td>Python</td>
+                        <td>To be announced</td>
+                        <td>PKR 3,000</td>
+                    </tr>
+                    <tr>
+                        <td>Amazon Virtual Assistant</td>
+                        <td>To be announced</td>
+                        <td>PKR 3,000</td>
+                    </tr>
+                    <tr>
+                        <td>Shopify</td>
+                        <td>To be announced</td>
+                        <td>PKR 3,000</td>
+                    </tr>
+                    <tr>
+                        <td>Graphic Designing</td>
+                        <td>To be announced</td>
+                        <td>PKR 3,000</td>
+                    </tr>
+                    <tr>
+                        <td>SEO</td>
+                        <td>To be announced</td>
+                        <td>PKR 3,000</td>
+                    </tr>
+                    <tr>
+                        <td>WordPress</td>
+                        <td>To be announced</td>
+                        <td>PKR 3,000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Admission Form Section (Inputs, Labels, Radio, Checkbox, Select, Range, Textarea, Buttons) -->
+        <section id="admission" class="card-box">
+            <h2>Online Admission Form</h2>
+            <form action="/action.php">
+
+                <div class="form-group">
+                    <label for="username">Full Name:</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Create Student Portal Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Enter password">
+                </div>
+
+                <div class="form-group">
+                    <label for="age-num">Your Age:</label>
+                    <input type="number" id="age-num" name="age_num" placeholder="18">
+                </div>
+
+                <div class="form-group">
+                    <label for="class-time">Preferred Class Time:</label>
+                    <input type="time" id="class-time" name="class_time">
+                </div>
+
+                <div class="form-group">
+                    <label for="badge-color">Pick Your Student ID Card Color:</label>
+                    <input type="color" id="badge-color" name="badge_color">
+                </div>
+
+                <div class="form-group">
+                    <p>Select Gender:</p>
+                    <input type="radio" name="gender" id="male" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" name="gender" id="female" value="female">
+                    <label for="female">Female</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="profession">Choose Your Current Status:</label>
+                    <select name="profession" id="profession">
+                        <option>Select your option</option>
+                        <option value="stu" selected>Student</option>
+                        <option value="dev">Developer</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="skill-level">Current Computer Knowledge (0 to 100):</label>
+                    <input type="range" id="skill-level" name="skill_level" min="0" max="100" step="10">
+                </div>
+
+                <div class="form-group">
+                    <input type="checkbox" name="terms" id="terms" checked>
+                    <label for="terms">I agree to attend practical lab sessions regularly</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="feedback">Why do you want to join RohtasTech?</label>
+                    <br>
+                    <textarea id="feedback" name="feedback" rows="4" cols="50" placeholder="Write your message here..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit">Submit Application</button>
+                    <button type="reset">Reset Form</button>
+                </div>
+
+            </form>
+        </section>
+
+        <!-- Contact: wrap-reverse, align-content space-evenly, flex shorthand -->
+        <section id="contact" class="card-box">
+            <h2>Contact Us</h2>
+            <div class="contact">
+                <p>Address: Jhelum, Pakistan</p>
+                <p>Phone: ADD PHONE NUMBER</p>
+                <p>Email: ADD EMAIL</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Aside & Footer -->
+    <aside class="card-box">
+        <h3>Quick Search on YouTube</h3>
+        <form action="https://www.youtube.com/results">
+            <input type="text" placeholder="Search Rohtastech" name="search_query">
+            <button type="submit">Search</button>
+        </form>
+    </aside>
+
+
+    <footer id="main-footer">
+        <p>RohtasTech IT Center Jhelum &copy; 2026 | Learn &amp; Grow!</p>
+    </footer>
+
+    </div>
+
+</body>
+</html>
